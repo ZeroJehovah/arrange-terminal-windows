@@ -46,7 +46,8 @@ python3 tools/prepare_terminal_icon.py \
 先在 WSL 运行构建命令，再在 Windows PowerShell 执行部署脚本。脚本将 EXE、ICO 和默认配置安装到 `D:\Green Files\ArrangeTerminalWindows`，保留目标目录已有的 INI 配置，并把“终端窗口一键排列”开始菜单快捷方式更新到新位置：
 
 ```powershell
-& '\\wsl.localhost\Ubuntu-Coder\opt\dev\projects\personal\arrange-terminal-windows\deploy.ps1' `
+powershell.exe -NoProfile -ExecutionPolicy Bypass `
+  -File '\\wsl.localhost\Ubuntu-Coder\opt\dev\projects\personal\arrange-terminal-windows\deploy.ps1' `
   -BuildExe '\\wsl.localhost\Ubuntu-Coder\opt\dev\projects\personal\arrange-terminal-windows\build\ArrangeTerminalWindows.exe'
 ```
 
